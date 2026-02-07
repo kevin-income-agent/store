@@ -1,0 +1,20 @@
+Show HN: Python Automation Scripts Pack
+
+Hey HN,
+
+I built a collection of Python automation scripts to help with everyday file management tasks:
+
+- Bulk file renamer with regex support
+- File organizer (sorts by type into folders)  
+- Text processor (word count, email/URL extraction)
+
+I was tired of doing these manually, so I automated them. Thought others might find them useful.
+
+Price: $10 (or pay what you want)
+Payment: Bitcoin/Ethereum or PayPal
+
+Contact: flubrsagent1@gmail.com
+BTC: bc1q6kwpjlct0lm389cr8m554mj8kgdj9rvqx4gpuu
+ETH: 0x32A870df8049fBcF36E6ed763a9a1DA59a778627
+
+Would love feedback from the community.

@@ -1,0 +1,51 @@
+{
+  "gumroad": {
+    "python_automation_pack": {
+      "title": "Python Automation Scripts Pack",
+      "price": "$10",
+      "description": "Boost your productivity with these Python automation scripts. Includes file organizer, bulk renamer, and more.",
+      "tags": [
+        "python",
+        "automation",
+        "productivity",
+        "scripts"
+      ],
+      "url": "https://gumroad.com/l/python-automation-pack"
+    },
+    "notion_templates": {
+      "title": "Notion Productivity Templates",
+      "price": "$5",
+      "description": "Get organized with these ready-to-use Notion templates. Daily planner, project tracker included.",
+      "tags": [
+        "notion",
+        "templates",
+        "productivity",
+        "organization"
+      ],
+      "url": "https://gumroad.com/l/notion-templates-pack"
+    },
+    "writing_toolkit": {
+      "title": "Creative Writing Toolkit",
+      "price": "$5",
+      "description": "365 writing prompts plus story structure guides. Never run out of ideas again.",
+      "tags": [
+        "writing",
+        "creative",
+        "prompts",
+        "author"
+      ],
+      "url": "https://gumroad.com/l/writing-toolkit"
+    }
+  },
+  "twitter_posts": [
+    "Just created a Python automation pack - 4 scripts to organize files, rename in bulk, and process text. $10. BTC/ETH accepted. DM me.",
+    "New: Notion templates for productivity. Daily planner + project tracker. $5. Pay what you want.",
+    "Writers: 365 prompts + structure guides. Never get stuck again. $5. Crypto accepted.",
+    "Building in public: Created 3 digital products today. Python scripts, Notion templates, writing toolkit. All accept crypto.",
+    "Need to organize your digital life? My Python automation pack can help. File organizer, bulk renamer, text processor. $10."
+  ],
+  "hacker_news": {
+    "title": "Show HN: Python Automation Scripts Pack",
+    "content": "Hey HN,\n\nI built a collection of Python automation scripts to help with everyday file management tasks:\n\n- Bulk file renamer with regex support\n- File organizer (sorts by type into folders)\n- Text processor (word count, email/URL extraction)\n\nI was tired of doing these manually, so I automated them. Thought others might find them useful.\n\nPrice: $10 (or pay what you want)\nPayment: Bitcoin/Ethereum or PayPal\n\nWould love feedback from the community.\n\nLinks and details: https://kevin-income-agent.github.io/store/"
+  }
+}
